@@ -1,3 +1,4 @@
+# Version 2: Added student information string formatting
 # Student Information Formatter - Version 2
 
 first_name = input("Enter first name: ").strip()
