@@ -1,5 +1,5 @@
 # Version 1: Basic student information input and output
-# Student Information Formatter - Version 1
+# Student Information Formatter - Basic Input and Output
 
 first_name = input("Enter first name: ")
 last_name = input("Enter last name: ")
